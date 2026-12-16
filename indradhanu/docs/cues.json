@@ -1,0 +1,799 @@
+{
+ "duration": 208.976,
+ "voice": {
+  "file": "indradhanu/audio/vo/voiceover.wav",
+  "start": 0,
+  "gain_db": 0
+ },
+ "music": {
+  "file": "indradhanu/output/music_bed.wav",
+  "offset": 0,
+  "gain_db": -20,
+  "duck_db": -6,
+  "fade_out": 1.5
+ },
+ "sfx": [
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.35,
+   "gain_db": -22.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.379,
+   "gain_db": -22.214285714285715
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.432,
+   "gain_db": -22.428571428571427
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.5,
+   "gain_db": -22.642857142857142
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.581,
+   "gain_db": -22.857142857142858
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.672,
+   "gain_db": -23.071428571428573
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.774,
+   "gain_db": -23.285714285714285
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 0.884,
+   "gain_db": -23.5
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 1.002,
+   "gain_db": -23.714285714285715
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 1.128,
+   "gain_db": -23.928571428571427
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 1.262,
+   "gain_db": -24.142857142857142
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 1.402,
+   "gain_db": -24.357142857142858
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 1.548,
+   "gain_db": -24.571428571428573
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 1.701,
+   "gain_db": -24.785714285714285
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 1.86,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 3.62,
+   "gain_db": -21,
+   "max_len": 1.0
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 7.8,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 12.36,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 16.76,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 17.34,
+   "gain_db": -12
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 18.3,
+   "gain_db": -17,
+   "max_len": 1.2
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 21.76,
+   "gain_db": -19.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 21.85,
+   "gain_db": -19.5
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 21.94,
+   "gain_db": -20.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 22.03,
+   "gain_db": -20.5
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 22.12,
+   "gain_db": -21.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 22.21,
+   "gain_db": -21.5
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 22.3,
+   "gain_db": -22.0
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 23.42,
+   "gain_db": -13
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 25.5,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 28.22,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 30.375,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 30.54,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 31.22,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 31.6,
+   "gain_db": -14
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 32.58,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 36.36,
+   "gain_db": -12
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 38.14,
+   "gain_db": -20.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 38.26,
+   "gain_db": -20.666666666666668
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 38.38,
+   "gain_db": -21.333333333333332
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 38.5,
+   "gain_db": -22.0
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 44.18,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 46.16,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/swoosh_rise.wav",
+   "t": 47.5,
+   "gain_db": -13
+  },
+  {
+   "file": "assets/audio/sfx/shimmer.wav",
+   "t": 47.62,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 54.93,
+   "gain_db": -16,
+   "max_len": 1.2
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 56.84,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 58.08,
+   "gain_db": -19
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 58.43,
+   "gain_db": -20
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 58.78,
+   "gain_db": -21
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 59.13,
+   "gain_db": -22
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 63.22,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 63.46,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 63.46,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 64.34,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 65.04,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/swoosh_rise.wav",
+   "t": 66.56,
+   "gain_db": -17,
+   "align": "start"
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 69.7,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 71.56,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 72.46,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 76.34,
+   "gain_db": -18,
+   "max_len": 0.9
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 77.18,
+   "gain_db": -18,
+   "max_len": 0.9
+  },
+  {
+   "file": "assets/audio/sfx/typing_bed.wav",
+   "t": 80.76,
+   "gain_db": -21,
+   "align": "start",
+   "trim": [
+    12.9,
+    13.9
+   ]
+  },
+  {
+   "file": "assets/audio/sfx/success.wav",
+   "t": 85.98,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 88.9,
+   "gain_db": -14
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 90.44,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 93.49,
+   "gain_db": -16,
+   "max_len": 1.2
+  },
+  {
+   "file": "assets/audio/sfx/swoosh_rise.wav",
+   "t": 96.92,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 99.74,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 102.52,
+   "gain_db": -14
+  },
+  {
+   "file": "assets/audio/sfx/success.wav",
+   "t": 105.62,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 108.94,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 109.86,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 112.58,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/swoosh_rise.wav",
+   "t": 113.58,
+   "gain_db": -19,
+   "align": "start"
+  },
+  {
+   "file": "assets/audio/sfx/swoosh_rise.wav",
+   "t": 116.2,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 117.44,
+   "gain_db": -14
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 117.84,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 118.96,
+   "gain_db": -18,
+   "max_len": 1.2
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 124.2,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 126.12,
+   "gain_db": -19.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 126.28,
+   "gain_db": -19.666666666666668
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 126.44,
+   "gain_db": -20.333333333333332
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 126.6,
+   "gain_db": -21.0
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 128.3,
+   "gain_db": -18,
+   "max_len": 0.9
+  },
+  {
+   "file": "assets/audio/sfx/swoosh_rise.wav",
+   "t": 130.62,
+   "gain_db": -18,
+   "align": "start"
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 131.3,
+   "gain_db": -19
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 132.3,
+   "gain_db": -19
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 132.88,
+   "gain_db": -19
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 133.58,
+   "gain_db": -19
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 134.34,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 138.4,
+   "gain_db": -18,
+   "max_len": 0.8
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 139.38,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 140.9,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 143.46,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 145.82,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 146.8,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 147.84,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 149.54,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 150.92,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 152.38,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/success.wav",
+   "t": 156.88,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 158.82,
+   "gain_db": -16
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 159.76,
+   "gain_db": -12
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 161.64,
+   "gain_db": -16,
+   "max_len": 0.9
+  },
+  {
+   "file": "assets/audio/sfx/success.wav",
+   "t": 163.1,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 166.8,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 167.3,
+   "gain_db": -18,
+   "max_len": 1.0
+  },
+  {
+   "file": "assets/audio/sfx/click.wav",
+   "t": 170.34,
+   "gain_db": -13
+  },
+  {
+   "file": "assets/audio/sfx/success.wav",
+   "t": 170.44,
+   "gain_db": -17
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 175.8,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 176.42,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/pop_hi.wav",
+   "t": 177.16,
+   "gain_db": -15
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 177.26,
+   "gain_db": -13
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 177.961,
+   "gain_db": -19,
+   "max_len": 1.0
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 180.35,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 180.61,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 181.89,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 183.21,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 184.68,
+   "gain_db": -19.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 184.76,
+   "gain_db": -20.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 184.84,
+   "gain_db": -21.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 185.52,
+   "gain_db": -19.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 185.6,
+   "gain_db": -20.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 185.68,
+   "gain_db": -21.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 186.16,
+   "gain_db": -19.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 186.24,
+   "gain_db": -20.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 186.32,
+   "gain_db": -21.0
+  },
+  {
+   "file": "assets/audio/sfx/success.wav",
+   "t": 187.21,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/typing_bed.wav",
+   "t": 189.34,
+   "gain_db": -20,
+   "align": "start",
+   "trim": [
+    12.9,
+    13.9
+   ]
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 191.64,
+   "gain_db": -11
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 192.48,
+   "gain_db": -15,
+   "max_len": 1.4
+  },
+  {
+   "file": "assets/audio/sfx/pop.wav",
+   "t": 195.66,
+   "gain_db": -18
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 196.6,
+   "gain_db": -21.0
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 196.67,
+   "gain_db": -21.375
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 196.74,
+   "gain_db": -21.75
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 196.81,
+   "gain_db": -22.125
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 196.88,
+   "gain_db": -22.5
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 196.95,
+   "gain_db": -22.875
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 197.02,
+   "gain_db": -23.25
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 197.09,
+   "gain_db": -23.625
+  },
+  {
+   "file": "assets/audio/sfx/tick.wav",
+   "t": 197.16,
+   "gain_db": -24.0
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 197.79,
+   "gain_db": -17,
+   "max_len": 0.7
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 198.13,
+   "gain_db": -17,
+   "max_len": 0.7
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 198.87,
+   "gain_db": -17,
+   "max_len": 0.7
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 199.85,
+   "gain_db": -17,
+   "max_len": 0.7
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_fast.wav",
+   "t": 200.73,
+   "gain_db": -17,
+   "max_len": 0.7
+  },
+  {
+   "file": "assets/audio/sfx/whoosh_soft.wav",
+   "t": 203.42,
+   "gain_db": -15,
+   "max_len": 1.4
+  },
+  {
+   "file": "assets/audio/sfx/shimmer.wav",
+   "t": 203.52,
+   "gain_db": -14
+  },
+  {
+   "file": "assets/audio/sfx/thump.wav",
+   "t": 207.32,
+   "gain_db": -17
+  }
+ ]
+}

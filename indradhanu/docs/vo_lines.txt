@@ -1,0 +1,34 @@
+Every year, thousands of people die. Not because of the disaster, but because of how unprepared we are.
+In Pune, the dam is released every monsoon. We know it is coming, and still, people die.
+And every monsoon, the same headline. Telecom services, down.
+In Nepal, people knew the flood was coming. Seven towers went down, and they vanished within seconds.
+In Chennai, a third of all cell towers. In Himachal, two out of three.
+WAN, MAN and LAN go down. And radio? Not everybody has one.
+The control room goes blind. The people who were being saved are no longer being saved.
+In the first hours, rescue needs three things. Eyes. Location. Contact.
+|0.4
+Meet Indradhanu. Offline-first search, rescue and coordination, run by agents, with zero network.
+Scenario one. Someone taps SOS. It hops phone to phone over Bluetooth, encrypted, until it reaches a responder.
+Messages, locations, photos and voice notes. And our LoRa hardware stretches the reach from ten metres to ten kilometres.
+We don't know if it is one person or twenty, so whatever is nearest and free goes first. A drone, an ambulance, or both.
+If the drone is first, its vision model briefs the ambulance on the way. If the ambulance is first, the drone brings medical supplies.
+That model is light. Two point three gigabytes, and forty-five percent less GPU time.
+|0.3
+Scenario two. Nobody has a phone. The drone swarm searches on its own, finds the people, and calls for help.
+No GPS? We match its photos to offline satellite maps. Ninety-three percent land on the exact tile.
+It all runs on a laptop or a military field computer. And a small tethered balloon lifts our LoRa modules to stretch the range.
+|0.3
+And the control room works offline too, with one live map of every unit and every report.
+A report comes in. Fire, in Kasarwadi. The orchestrator plans, and the agents work in parallel.
+Is it real? It sweeps every camera, drone, sensor and report within six hundred metres.
+Repeat callers count once, and duplicates merge. Still unsure? The nearest drone or crew goes to look.
+Then the solver assigns who is near and free, by travel time, capability and priority.
+The route avoids closed roads, flooded roads, and roads likely to be blocked by the time the unit arrives, within each vehicle's water limit.
+Halfway there, a crew reports the bridge is down. The route is redrawn around it. Same unit, same job.
+Two agencies sent to one job get flagged. No model ever produces a number, and an officer approves what policy does not delegate.
+A task closes only with proof. Dispatched, arrived, delivered.
+Every role sees what it should. Citizens, field crews, ward officers, and the commissioner.
+Every SOS, decision and dispatch is signed into an offline ledger. Change three hundred to three thousand, and it is caught. That is evidence, even in a war.
+One system, many cities, many disasters. Floods, fires, collapses, wars, campuses and industry.
+|0.5
+Indradhanu. When the network falls, help still finds the people who need it.

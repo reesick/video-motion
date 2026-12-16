@@ -7,6 +7,7 @@ No After Effects, no editor.
 | Project | Folder | What it is |
 |---|---|---|
 | DisruptionOps launch film | `alos/` | 74 s product film for the PayPal hackathon, light theme, intro 1 "parts burst" |
+| INDRADHANU SaaS explainer | `indradhanu/` | 3:31 offline-first rescue platform explainer, 28 scenes. Start at `indradhanu/HANDOFF.md` |
 | Madison explainer remake | `studio/`, `docs/` | Shot-for-shot remake of the first 57.5 s of a reference explainer |
 
 ## Layout
@@ -40,6 +41,7 @@ pip install numpy soundfile edge-tts openai-whisper pillow
 ```powershell
 powershell -ExecutionPolicy Bypass -File alos\make.ps1          # DisruptionOps, light -> alos\output\disruptionops_launch_light.mp4
 powershell -ExecutionPolicy Bypass -File alos\make_intros.ps1   # all 5 intros     -> alos\output\intros\
+powershell -ExecutionPolicy Bypass -File indradhanu\make.ps1    # INDRADHANU     -> indradhanu\output\indradhanu_explainer.mp4
 powershell -ExecutionPolicy Bypass -File make.ps1               # Madison remake   -> output\madison_first_half.mp4
 ```
 

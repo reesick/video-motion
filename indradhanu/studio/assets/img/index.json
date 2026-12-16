@@ -1,0 +1,302 @@
+{
+ "news_collage.png": {
+  "width": 1536,
+  "height": 1024,
+  "what": "Problem: news-headline collage (Ratopati Nepal telecom flood damage, DoT intra-circle roaming, TOI telecom restoration, TNN Panshet power, Indus Towers) over dark storm valley with cell tower",
+  "source": "research/deck_big/image6.png"
+ },
+ "slide03_news_collage.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Deck slide 03 full: same news collage as full 16:9 slide",
+  "source": "research/deck_slides/slide_03.png"
+ },
+ "system_flow.png": {
+  "width": 1672,
+  "height": 941,
+  "what": "INDRADHANU SYSTEM FLOW diagram: 1 any signal in -> 2 edge AI offline -> 3 agentic dashboard -> 4 policy gate -> 5 execution -> 6 offline mesh delivery -> 7 help reaches people, 8 officer approval, replan loop",
+  "source": "research/deck_big/image29.png"
+ },
+ "slide05_system_flow.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Deck slide 05 full: INDRADHANU system flow diagram on slide",
+  "source": "research/deck_slides/slide_05.png"
+ },
+ "bitchat_deck_phone_carfire.png": {
+  "width": 312,
+  "height": 691,
+  "what": "Phone screenshot cropped from deck slide 07 (left): BitChat mesh, car-fire photo from @anon7415 + AI description received over mesh",
+  "source": "research/deck_slides/slide_07.png",
+  "crop": [
+   1160,
+   216,
+   1472,
+   907
+  ]
+ },
+ "bitchat_deck_phone_quake.png": {
+  "width": 312,
+  "height": 691,
+  "what": "Phone screenshot cropped from deck slide 07 (right): BitChat mesh, earthquake rescue photo + AI description",
+  "source": "research/deck_slides/slide_07.png",
+  "crop": [
+   1505,
+   216,
+   1817,
+   907
+  ]
+ },
+ "bitchat_carfire.jpg": {
+  "width": 722,
+  "height": 1600,
+  "what": "Original full-res BitChat screenshot (722x1600): car-fire camera alert with AI description over mesh, role chips, SOS composer",
+  "source": "research/media/kh_screenshots/95fe6ccb-5ac1-4bd5-b45f-ae4b6c9a043a.jpg"
+ },
+ "bitchat_quake.jpg": {
+  "width": 722,
+  "height": 1600,
+  "what": "Original full-res BitChat screenshot: earthquake rescue photo + AI description over mesh",
+  "source": "research/media/kh_screenshots/70e7091f-11eb-4847-8fae-1026d95ba80b.jpg"
+ },
+ "bitchat_firefighters.jpg": {
+  "width": 722,
+  "height": 1600,
+  "what": "Original full-res BitChat screenshot: firefighters at vehicle fire + AI description",
+  "source": "research/media/kh_screenshots/5cecc161-e35b-4875-ae11-707395fdc28e.jpg"
+ },
+ "bitchat_phone_photo.jpg": {
+  "width": 1200,
+  "height": 1600,
+  "what": "Photo of real Android phone running Indradhanu BitChat build: Nearby 1 person in range, SOS / Report / Map, role chips",
+  "source": "research/media/kh_video/image.png"
+ },
+ "bitchat_mesh_chat.png": {
+  "width": 1344,
+  "height": 2780,
+  "what": "UPSTREAM BitChat README image: mesh chat UI (not our build; background use only)",
+  "source": "research/media/bitchat/readme-mesh-chat.png"
+ },
+ "bitchat_globe.png": {
+  "width": 1344,
+  "height": 2780,
+  "what": "UPSTREAM BitChat README image: geohash globe (not our build; background use only)",
+  "source": "research/media/bitchat/readme-geohash-globe.png"
+ },
+ "slide13_lora_iot_path.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Deck slide 13 full: IoT + LoRa hardware path diagram (no real hardware photo exists anywhere)",
+  "source": "research/deck_slides/slide_13.png"
+ },
+ "mm_query_patch.png": {
+  "width": 310,
+  "height": 310,
+  "what": "Map matching run 1: rotated (133.4 deg) / scaled 0.95x query patch",
+  "source": "research/footage/mapmatch/mm_run1_img1_query_patch.png"
+ },
+ "mm_source_tile.png": {
+  "width": 579,
+  "height": 538,
+  "what": "Map matching run 1: retrieved satellite source tile 18.465071_73.868115",
+  "source": "research/footage/mapmatch/mm_run1_img2_retrieved_source_image.png"
+ },
+ "mm_localized.png": {
+  "width": 579,
+  "height": 538,
+  "what": "Map matching run 1: green localized footprint polygon on source tile",
+  "source": "research/footage/mapmatch/mm_run1_img3_localized_footprint_in_source.png"
+ },
+ "mm_aligned.png": {
+  "width": 310,
+  "height": 310,
+  "what": "Map matching run 1: matched region warped back to align with query",
+  "source": "research/footage/mapmatch/mm_run1_img4_matching_region_aligned_to_query.png"
+ },
+ "mm_sift_matches.png": {
+  "width": 889,
+  "height": 538,
+  "what": "Map matching run 1: SIFT/RANSAC verified correspondences, 807 inliers, 0.09 px",
+  "source": "research/footage/mapmatch/mm_run1_img5_verified_feature_correspondences.png"
+ },
+ "mm_sift_matches_run3.png": {
+  "width": 1178,
+  "height": 566,
+  "what": "Map matching run 3: verified correspondences, 1058 inliers, rotation 228.9 deg, scale 1.29x",
+  "source": "research/footage/mapmatch/mm_run3_img5_verified_feature_correspondences.png"
+ },
+ "mm_localized_run3.png": {
+  "width": 639,
+  "height": 566,
+  "what": "Map matching run 3: localized footprint on source tile",
+  "source": "research/footage/mapmatch/mm_run3_img3_localized_footprint_in_source.png"
+ },
+ "mm_matches_deck.png": {
+  "width": 1002,
+  "height": 578,
+  "what": "Map matching (repo results): rotated query joined to tile by dense green RANSAC lines",
+  "source": "research/media/mapmatch/02_0_matches_image.png"
+ },
+ "mm_localized_deck.png": {
+  "width": 639,
+  "height": 566,
+  "what": "Map matching (repo results): green footprint on tile",
+  "source": "research/media/mapmatch/01_0_localized.png"
+ },
+ "mm_ui_results.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Map matcher web UI result grid (query, source, footprint, aligned, inliers)",
+  "source": "research/footage/mapmatch/mm_run1_b_results_view.png"
+ },
+ "mm_ui_status.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Map matcher web UI status: retrieved tile, inliers, reprojection error, lat/lon, correct YES",
+  "source": "research/footage/mapmatch/mm_run1_a_status_top.png"
+ },
+ "mm_ui_rejected.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Map matcher honest rejection: \"Best candidate has insufficient geometric evidence\"",
+  "source": "research/footage/mapmatch/mm_run2_a_status_top.png"
+ },
+ "mm_pccoe_satellite.png": {
+  "width": 701,
+  "height": 601,
+  "what": "Google satellite/map view of PCCOE Akurdi (context)",
+  "source": "research/media/mapmatch/ui.png"
+ },
+ "drone_rooftop_overview.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Sim: rooftop flood rescue, 3D Pune city, ~50 drone footprints over flood, log hidden",
+  "source": "research/footage/drone/rooftop_02_overview_clean.png"
+ },
+ "drone_rooftop_incident.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Sim: camera flown to rooftop incident, incident beacon + selection card",
+  "source": "research/footage/drone/rooftop_05_incident_focus.png"
+ },
+ "drone_rooftop_follow.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Sim: follow cam close on drone D01 with sensor ring over 3D city",
+  "source": "research/footage/drone/rooftop_09_follow_clean.png"
+ },
+ "drone_rooftop_search_layer.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Sim: search-probability grid layer over the rooftop flood city",
+  "source": "research/footage/drone/rooftop_13_search_probability_layer.png"
+ },
+ "drone_pccoe_overview.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Sim: PCMC Pawana night round PCCOE, 14 km region map with H/S/W/R unit markers on the river",
+  "source": "research/footage/drone/pccoe_02_overview_clean.png"
+ },
+ "drone_pccoe_follow.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Sim: PCCOE follow view, drone over Pawana flood corridor with incident beacon, D01 agent decision card",
+  "source": "research/footage/drone/pccoe_08_follow_view.png"
+ },
+ "drone_deploy_matched.png": {
+  "width": 1440,
+  "height": 900,
+  "what": "Sim UI: 20 drones, coverage rings, RESCUE/BASE/HOSPITAL/SHELTER, log \"D01 simulated first_aid delivery\"",
+  "source": "research/media/drone_cache/3d-deploy-matched.png"
+ },
+ "drone_battery_rtb.png": {
+  "width": 1440,
+  "height": 900,
+  "what": "Sim UI: 5 drones, log \"D04 battery low (23%); returning to base\", 10 people assisted",
+  "source": "research/media/drone_cache/3d-local-before.png"
+ },
+ "drone_closeup_rings.png": {
+  "width": 946,
+  "height": 450,
+  "what": "Sim: close 3D drones, teal search rings, flight lines, SHELTER, R01 EMS (low-res 946x450)",
+  "source": "research/media/drone_root/Screenshot 2026-10-11 013040.png"
+ },
+ "drone_ops_overview.png": {
+  "width": 1600,
+  "height": 1000,
+  "what": "drone_ops: older light UI response overview, 50 drones over flooded 3D Pune, incident queue, fleet, ground response",
+  "source": "research/media/drone_ops/operations-overview.png"
+ },
+ "drone_ops_top.png": {
+  "width": 1600,
+  "height": 1000,
+  "what": "drone_ops: top camera plan view",
+  "source": "research/media/drone_ops/operations-top.png"
+ },
+ "drone_ops_random.png": {
+  "width": 1600,
+  "height": 1000,
+  "what": "drone_ops: random scenario accepted, 50 aircraft",
+  "source": "research/media/drone_ops/operations-random.png"
+ },
+ "drone_viewer_incidents.png": {
+  "width": 1917,
+  "height": 901,
+  "what": "Deck image125: drone viewer Operations / Incidents queue (resolved rooftop rescue etc.) + 3D PCMC map with PC-BOAT/PC-FIRE units",
+  "source": "research/deck_big/image125.png"
+ },
+ "slide14_supply_drop_sim.png": {
+  "width": 930,
+  "height": 683,
+  "what": "Crop of deck slide 14: drone supply-drop simulation 3D city map (river, PC-BOAT/PC-FIRE units, SHELTER, DRONE BASE)",
+  "source": "research/deck_slides/slide_14.png",
+  "crop": [
+   99,
+   222,
+   1029,
+   905
+  ]
+ },
+ "agentic_orchestration.png": {
+  "width": 1672,
+  "height": 941,
+  "what": "Deck image143: INDRADHANU AGENTIC ORCHESTRATION (signals -> intake -> world state -> LangGraph triage..observe, WORLD CHANGED replan loop)",
+  "source": "research/deck_big/image143.png"
+ },
+ "langgraph_tree_memory.png": {
+  "width": 1672,
+  "height": 941,
+  "what": "Deck image144: LANGGRAPH TREE & MEMORY (situation/operations/planning/command, shared state, private memory namespaces, checkpointer)",
+  "source": "research/deck_big/image144.png"
+ },
+ "slide21_agentic_core.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Deck slide 21 full: Agentic Core, a cyclical graph",
+  "source": "research/deck_slides/slide_21.png"
+ },
+ "slide22_langgraph_tree.png": {
+  "width": 1920,
+  "height": 1080,
+  "what": "Deck slide 22 full: LangGraph tree & memory",
+  "source": "research/deck_slides/slide_22.png"
+ },
+ "arch_agentic_orchestration.png": {
+  "width": 1920,
+  "height": 1254,
+  "what": "Repo diagram 01: whole agentic system in seven bands (signals, intake agents, Postgres world state, spine, LangGraph cycle, memory/ledger, LLM agents)",
+  "source": "research/repo_dops/docs/architecture/01-agentic-orchestration.png"
+ },
+ "arch_langgraph_graph.png": {
+  "width": 1920,
+  "height": 3544,
+  "what": "Repo diagram 02: tall compiled LangGraph, all nodes, retry loop, interrupt approval (vertical scroll)",
+  "source": "research/repo_dops/docs/architecture/02-langgraph-agent-graph.png"
+ },
+ "arch_system.png": {
+  "width": 1920,
+  "height": 822,
+  "what": "Repo diagram 03: deployed system (edge VLM node, bitchat phones, gateway, FastAPI on Render, Supabase, Vercel console)",
+  "source": "research/repo_dops/docs/architecture/03-system-architecture.png"
+ }
+}

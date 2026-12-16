@@ -11,6 +11,7 @@ align=peak: the file's loudest sample lands exactly on t (the "measured peak" ru
 Final master is loudness-normalised with ffmpeg loudnorm to -14 LUFS / -1 dBTP.
 """
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -27,6 +28,7 @@ def load(path, start=0.0, end=None):
     cmd += ["-to", str(end)] if end else []
     subprocess.run(cmd + [tmp], check=True)
     x, _ = sf.read(tmp, dtype="float32")
+    os.remove(tmp)
     return x if x.ndim == 2 else np.stack([x, x], 1)
 
 
@@ -88,4 +90,5 @@ for c in cues["sfx"]:
 pre = tempfile.mktemp(suffix=".wav")
 sf.write(pre, mix, SR, subtype="FLOAT")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", pre, "-af", "loudnorm=I=-14:TP=-1:LRA=11", "-ar", str(SR), out], check=True)
+os.remove(pre)
 print("wrote", out)

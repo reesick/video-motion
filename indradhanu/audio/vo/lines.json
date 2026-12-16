@@ -1,0 +1,187 @@
+{
+ "voice": "en-US-AvaNeural",
+ "rate": "+4%",
+ "duration": 208.976,
+ "lines": [
+  {
+   "i": 1,
+   "text": "Every year, thousands of people die. Not because of the disaster, but because of how unprepared we are.",
+   "start": 0.3,
+   "end": 6.479
+  },
+  {
+   "i": 2,
+   "text": "In Pune, the dam is released every monsoon. We know it is coming, and still, people die.",
+   "start": 6.819,
+   "end": 13.066
+  },
+  {
+   "i": 3,
+   "text": "And every monsoon, the same headline. Telecom services, down.",
+   "start": 13.406,
+   "end": 18.026
+  },
+  {
+   "i": 4,
+   "text": "In Nepal, people knew the flood was coming. Seven towers went down, and they vanished within seconds.",
+   "start": 18.366,
+   "end": 24.992
+  },
+  {
+   "i": 5,
+   "text": "In Chennai, a third of all cell towers. In Himachal, two out of three.",
+   "start": 25.332,
+   "end": 29.885
+  },
+  {
+   "i": 6,
+   "text": "WAN, MAN and LAN go down. And radio? Not everybody has one.",
+   "start": 30.225,
+   "end": 34.993
+  },
+  {
+   "i": 7,
+   "text": "The control room goes blind. The people who were being saved are no longer being saved.",
+   "start": 35.333,
+   "end": 40.32
+  },
+  {
+   "i": 8,
+   "text": "In the first hours, rescue needs three things. Eyes. Location. Contact.",
+   "start": 40.66,
+   "end": 46.703
+  },
+  {
+   "i": 9,
+   "text": "Meet Indradhanu. Offline-first search, rescue and coordination, run by agents, with zero network.",
+   "start": 47.443,
+   "end": 54.588
+  },
+  {
+   "i": 10,
+   "text": "Scenario one. Someone taps SOS. It hops phone to phone over Bluetooth, encrypted, until it reaches a responder.",
+   "start": 54.928,
+   "end": 62.391
+  },
+  {
+   "i": 11,
+   "text": "Messages, locations, photos and voice notes. And our LoRa hardware stretches the reach from ten metres to ten kilometres.",
+   "start": 62.731,
+   "end": 70.467
+  },
+  {
+   "i": 12,
+   "text": "We don't know if it is one person or twenty, so whatever is nearest and free goes first. A drone, an ambulance, or both.",
+   "start": 70.807,
+   "end": 78.689
+  },
+  {
+   "i": 13,
+   "text": "If the drone is first, its vision model briefs the ambulance on the way. If the ambulance is first, the drone brings medical supplies.",
+   "start": 79.029,
+   "end": 87.127
+  },
+  {
+   "i": 14,
+   "text": "That model is light. Two point three gigabytes, and forty-five percent less GPU time.",
+   "start": 87.467,
+   "end": 92.83
+  },
+  {
+   "i": 15,
+   "text": "Scenario two. Nobody has a phone. The drone swarm searches on its own, finds the people, and calls for help.",
+   "start": 93.47,
+   "end": 100.745
+  },
+  {
+   "i": 16,
+   "text": "No GPS? We match its photos to offline satellite maps. Ninety-three percent land on the exact tile.",
+   "start": 101.085,
+   "end": 107.809
+  },
+  {
+   "i": 17,
+   "text": "It all runs on a laptop or a military field computer. And a small tethered balloon lifts our LoRa modules to stretch the range.",
+   "start": 108.149,
+   "end": 115.588
+  },
+  {
+   "i": 18,
+   "text": "And the control room works offline too, with one live map of every unit and every report.",
+   "start": 116.228,
+   "end": 122.089
+  },
+  {
+   "i": 19,
+   "text": "A report comes in. Fire, in Kasarwadi. The orchestrator plans, and the agents work in parallel.",
+   "start": 122.429,
+   "end": 129.216
+  },
+  {
+   "i": 20,
+   "text": "Is it real? It sweeps every camera, drone, sensor and report within six hundred metres.",
+   "start": 129.556,
+   "end": 135.642
+  },
+  {
+   "i": 21,
+   "text": "Repeat callers count once, and duplicates merge. Still unsure? The nearest drone or crew goes to look.",
+   "start": 135.982,
+   "end": 142.792
+  },
+  {
+   "i": 22,
+   "text": "Then the solver assigns who is near and free, by travel time, capability and priority.",
+   "start": 143.132,
+   "end": 148.492
+  },
+  {
+   "i": 23,
+   "text": "The route avoids closed roads, flooded roads, and roads likely to be blocked by the time the unit arrives, within each vehicle's water limit.",
+   "start": 148.832,
+   "end": 157.575
+  },
+  {
+   "i": 24,
+   "text": "Halfway there, a crew reports the bridge is down. The route is redrawn around it. Same unit, same job.",
+   "start": 157.915,
+   "end": 164.549
+  },
+  {
+   "i": 25,
+   "text": "Two agencies sent to one job get flagged. No model ever produces a number, and an officer approves what policy does not delegate.",
+   "start": 164.889,
+   "end": 172.707
+  },
+  {
+   "i": 26,
+   "text": "A task closes only with proof. Dispatched, arrived, delivered.",
+   "start": 173.047,
+   "end": 177.721
+  },
+  {
+   "i": 27,
+   "text": "Every role sees what it should. Citizens, field crews, ward officers, and the commissioner.",
+   "start": 178.061,
+   "end": 184.053
+  },
+  {
+   "i": 28,
+   "text": "Every SOS, decision and dispatch is signed into an offline ledger. Change three hundred to three thousand, and it is caught. That is evidence, even in a war.",
+   "start": 184.393,
+   "end": 194.346
+  },
+  {
+   "i": 29,
+   "text": "One system, many cities, many disasters. Floods, fires, collapses, wars, campuses and industry.",
+   "start": 194.686,
+   "end": 202.513
+  },
+  {
+   "i": 30,
+   "text": "Indradhanu. When the network falls, help still finds the people who need it.",
+   "start": 203.353,
+   "end": 207.777
+  }
+ ]
+}

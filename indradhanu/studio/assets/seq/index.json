@@ -1,0 +1,44 @@
+{
+ "drone_follow": {
+  "frames": 300,
+  "fps": 30,
+  "width": 1600,
+  "height": 900
+ },
+ "drone_overview": {
+  "frames": 360,
+  "fps": 30,
+  "width": 1600,
+  "height": 900
+ },
+ "drone_pccoe": {
+  "frames": 300,
+  "fps": 30,
+  "width": 1600,
+  "height": 900
+ },
+ "mapmatch": {
+  "frames": 450,
+  "fps": 30,
+  "width": 1600,
+  "height": 900
+ },
+ "vlm_annot": {
+  "frames": 325,
+  "fps": 30,
+  "width": 592,
+  "height": 360
+ },
+ "vlm_flood": {
+  "frames": 325,
+  "fps": 30,
+  "width": 792,
+  "height": 630
+ },
+ "vlm_raw": {
+  "frames": 240,
+  "fps": 30,
+  "width": 396,
+  "height": 480
+ }
+}

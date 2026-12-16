@@ -34,6 +34,14 @@ desktop.ini
 # other projects that live in this folder (not part of video-motion; they have Blender, venvs and big models)
 /bridge-whatif/
 /cartoon-shorts/
-/indradhanu/
+/naville-norush/
 /three-shorts/
 /whatif-studio/
+
+# INDRADHANU: keep sources, scenes, frame sequences, VO; drop raw footage, product-repo clones, renders, intermediates
+/indradhanu/research/
+/indradhanu/output/
+/indradhanu/audio/vo_v1/
+/indradhanu/audio/vo*/L*.wav
+/indradhanu/audio/vo*/L*.mp3
+/indradhanu/tools/logs//indradhanu/studio/assets/img/bitchat_quake.jpg
